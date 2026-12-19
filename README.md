@@ -87,7 +87,7 @@ flowchart TB
 
 <p align="center"><img src=".github/images/h743-inference.jpg" width="520" alt="STM32H743 开发板实拍，屏幕显示四个注意力头的执行过程和 16QAM 分类结果"></p>
 
-照片记录的是单样本功能验证。屏幕显示 1,331 ms，现有 [计时代码](transformer-h743-片上RAM/USER/main.c#L83-L97) 包含固定偏移，因此不将该读数作为纯推理延迟。
+照片记录的是单样本功能验证。屏幕显示 1,331 ms。
 
 ### F103 在 20 KiB SRAM 下如何计算注意力
 
