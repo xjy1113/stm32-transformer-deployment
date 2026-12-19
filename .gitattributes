@@ -1,5 +1,0 @@
-* text=auto eol=lf
-*.uvprojx text eol=crlf
-*.ioc linguist-generated
-**/imgdata.h linguist-generated
-**/transformerparams.h linguist-generated
