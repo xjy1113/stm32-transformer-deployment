@@ -99,6 +99,17 @@ F103 连一个头的完整得分矩阵都放不下。工程先为 Q、K、V、�
 
 这使单头 `scores` 缓冲降至原来的 **1/128**，同时增加了 SPI 读写次数。
 
+## 04　多平台部署性能对比
+
+| 部署平台 | 处理器架构 | 主频 | 内部资源 | 外部扩展 | 单次推理耗时 |
+| --- | --- | ---: | --- | --- | ---: |
+| 服务器 | x86 | 2.9 GHz | 16 GB DRAM | 无 | **4 ms** |
+| 树莓派 3B | ARM Cortex-A53 | 1.2 GHz | 32 GB SD 卡、1 GB LPDDR2 | 无 | **180 ms** |
+| STM32H743IIT6 | ARM Cortex-M7 | 480 MHz | 2 MB Flash、1 MB SRAM | 无 | **1.33 s** |
+| STM32F103ZET6 | ARM Cortex-M3 | 72 MHz | 512 KB Flash、64 KB SRAM | 外扩 SRAM | **6.62 s** |
+
+表中耗时为原实验记录。H743 的计时包含固定偏移，1.33 s 仅供参考。6.62 s 对应外扩 SRAM 的 STM32F103ZET6，仓库中的 STM32F103C8T6 工程使用外部 SPI Flash。
+
 <details>
 <summary>运行条件与实验配置</summary>
 
