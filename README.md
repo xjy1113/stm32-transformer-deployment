@@ -101,12 +101,13 @@ F103 连一个头的完整得分矩阵都放不下。工程先为 Q、K、V、�
 
 ## 04　多平台部署性能对比
 
-| 部署平台 | 处理器架构 | 主频 | 内部资源 | 外部扩展 | 单次推理耗时 |
+| 平台 | 处理器架构 | 主频 | 内部资源 | 外部资源 | 推理时间 |
 | --- | --- | ---: | --- | --- | ---: |
-| 服务器 | x86 | 2.9 GHz | 16 GB DRAM | 无 | **4 ms** |
+| 服务器端 | x86 | 2.9 GHz | 16 GB DRAM | 无 | **4 ms** |
 | 树莓派 3B | ARM Cortex-A53 | 1.2 GHz | 32 GB SD 卡、1 GB LPDDR2 | 无 | **180 ms** |
 | STM32H743IIT6 | ARM Cortex-M7 | 480 MHz | 2 MB Flash、1 MB SRAM | 无 | **1.33 s** |
-| **STM32F103ZET6** | ARM Cortex-M3 | 72 MHz | 512 KB Flash、64 KB SRAM | 外扩 SRAM | **6.62 s** |
+| STM32F103ZET6 | ARM Cortex-M3 | 72 MHz | 512 KB Flash、64 KB SRAM | 外扩 SRAM | **6.62 s** |
+| GD32F103C8T6 | ARM Cortex-M3 | 108 MHz | 64 KB Flash、20 KB SRAM | SPI Flash | **51.6 s** |
 
 <details>
 <summary>运行条件与实验配置</summary>
