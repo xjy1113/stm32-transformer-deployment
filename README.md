@@ -97,7 +97,7 @@ F103 连一个头的完整得分矩阵都放不下。工程先为 Q、K、V、�
 2. 在 128 个浮点数的缓冲区中执行 ReLU，分批读取 V 并累加出 8 维输出。
 3. 将结果写入对应头的拼接位置，复用同一缓冲区处理下一行，最后执行输出投影。
 
-这使单头 `scores` 缓冲降至原来的 **1/128**，同时增加了 SPI 读写次数。该比例只计得分数组。F103 部分展示 [Flash 驱动](F103C8T6_Flash-有位置编码/Core/Src/spi.c)、[位置编码读写](F103C8T6_Flash-有位置编码/transformer/Src/position_encoding.c) 和 [逐行推理源码](F103C8T6_Flash-有位置编码/transformer/Src/transformer.c)，暂无对应实板耗时数据。
+这使单头 `scores` 缓冲降至原来的 **1/128**，同时增加了 SPI 读写次数。
 
 <details>
 <summary>运行条件与实验配置</summary>
